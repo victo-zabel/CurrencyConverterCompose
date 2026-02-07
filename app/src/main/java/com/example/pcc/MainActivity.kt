@@ -310,7 +310,7 @@ class CurrencyRepo(private val api: CurrencyAPIService,
 
         try {
             val apiResponse = api.getLatestRate(
-                apiKey = "9ae293a17ea616cf2b421d43",
+                apiKey = "API_KEY",
                 baseCurrency = "USD"
             )
             saveRates(apiResponse)
